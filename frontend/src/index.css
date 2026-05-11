@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0f172a;
+}
+
+/* INPUT STYLE */
+.input {
+  @apply w-full px-4 py-3 rounded-xl bg-[#0f172a] text-white border border-gray-700 focus:outline-none focus:ring-2 focus:ring-cyan-500;
+}
+
+/* BUTTON STYLE */
+.btn-primary {
+  @apply w-full py-3 rounded-xl bg-cyan-500 hover:bg-cyan-600 transition-all text-white font-semibold;
+}
+
+/* CARD STYLE */
+.card {
+  @apply bg-[#1e293b] rounded-2xl p-6;
+}
